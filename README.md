@@ -1,5 +1,7 @@
 # DocuMind AI
 
+an application that allows businesses to upload documents and ask questions about their contents, with answers supported by source citations.
+
 Open http://127.0.0.1:8011 for the fictional guest workspace. Click a citation to read its extracted page. Create an account through Upload document and select a PDF, DOCX, UTF-8 text or Markdown file. Use the checkboxes to narrow retrieval. Owners can grant or revoke read access using the menu beside a file.
 
 ## Local Windows setup

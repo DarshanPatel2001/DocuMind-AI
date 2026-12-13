@@ -1,0 +1,12 @@
+fastapi>=0.115,<1
+uvicorn
+python-multipart
+pypdf
+python-docx
+sqlalchemy>=2,<3
+pgvector
+psycopg[binary]
+langchain-text-splitters>=0.3,<2
+httpx
+pytest
+fastembed==0.9.1

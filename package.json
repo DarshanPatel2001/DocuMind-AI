@@ -1,0 +1,1 @@
+{"scripts":{"build":"vite build","dev":"vite"},"dependencies":{"react":"^19","react-dom":"^19","lucide-react":"^0.513.0","vite":"^6"}}
